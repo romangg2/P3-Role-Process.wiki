@@ -17,10 +17,10 @@ As a **Hiring Manager for a P3 role**, you will be r**esponsible for sourcing, s
 **Step 1:** Please reach out to **Talent Ops to schedule a training section** for Greenhouse if you never used it before.
 
 * Make yourself familiar with [**Greenhouse**](https://paper.dropbox.com/doc/Greenhouse-How-To-Guide--Acb4LKi6L5GQ~9frFzeUPbZBAg-Dp8WZmycZ0Ls4S3CRDXTE). This doc will cover:
- * * Greenhouse Dashboard
- * *  Templates to use
- * *  How to reject candidates
- * *  How to move forward with candidates
+   * Greenhouse Dashboard
+   * Templates to use
+   * How to reject candidates
+   * How to move forward with candidates
 
 **Step 2:** Start **sourcing** your candidates using your network or Job sites
 * LinkedIn Messages Samples: [+Examples: LinkedIn Outreach Messages](https://paper.dropbox.com/doc/Examples-LinkedIn-Outreach-Messages-iKD3YF7NADYAwdiLVfpHA)
